@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Usuarios</title>
+</head>
+<body>
+  <h1>Formulario de Usuarios</h1>
+
+  <label for="nombre">Nombre:</label>
+  <input id="nombre" type="text"><br><br>
+
+  <label for="email">Email:</label>
+  <input id="email" type="text"><br><br>
+
+  <label for="edad">Edad:</label>
+  <input id="edad" type="number"><br><br>
+
+  <button id="enviar">Enviar</button>
+
+  <div id="resultado" style="margin-top: 20px; font-weight: bold;"></div>
+
+  <script>
+    // Evita que el botón recargue la página
+    const btn = document.getElementById('enviar');
+    btn.addEventListener('click', (e) => e.preventDefault());
+  </script>
+</body>
+</html>

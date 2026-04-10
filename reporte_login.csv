@@ -1,0 +1,4 @@
+Usuario,Email,Esperado,Obtenido,Estado
+"Usuario válido","willy.ciavato@gmail.com","OK","OK","PASÓ ✅"
+"Email incorrecto","willy.ciavato+fake@gmail.com","FAIL","FAIL","PASÓ ✅"
+"Password incorrecta","willy.ciavato@gmail.com","FAIL","FAIL","PASÓ ✅"
